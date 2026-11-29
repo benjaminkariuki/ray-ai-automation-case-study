@@ -1,0 +1,22 @@
+01:59:54  Run started (Schedule (GitHub Actions)) at 2026-11-29 01:59 UTC
+01:59:56  Settings loaded. Prompt: v1_warm | max jobs: 15
+02:00:18  Fetched 261 postings {'Himalayas': 240, 'RemoteOK': 18, 'Jobicy': 3}
+02:00:19  Keyword filter: 80 matched, 62 already processed, 15 new -> AI (3 deferred to next run)
+02:00:28  [1/15] Executive Assistant, Founder's Office @ Clera -> rejected: The role is an on-site Executive Assistant position at an aerospace company, not a staffin
+02:01:14  [2/15] Executive Assistant @ Bring IT -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:01:32  [3/15] Executive/Admin Assistant @ ASG Company -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:01:57  [4/15] Client Care Coordinator / Administrative Assistant (US West  @ Beacon Talent -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:02:05  [5/15] Executive Assistant for a US-Based Law Firm @ Paired -> rejected: The role is a fully remote Executive Assistant position at a staffing agency requiring flu
+02:02:16  [6/15] Remote Executive Assistant to the CEO @ Pearl Talent -> rejected: Fully remote Executive Assistant role placed by a staffing agency, requiring C1+ English p
+02:02:21  [7/15] Remote Executive Assistant to Founder - Client Support and O @ FreedUp -> rejected: This is a remote Executive Assistant agency role requiring C1-C2 English, placing an EA wi
+02:02:52  [8/15] Executive Assistant - Finance @ Yellow Card -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:03:00  [9/15] Administrative Assistant (Healthcare Account) @ virtualstaff36 -> rejected: Fully remote admin assistant role for a staffing agency requiring fluent English, placed w
+02:03:09  [10/15] Insurance Admin Assistant (023-1544) @ Hunt St -> rejected: Fully remote role for Philippines-based insurance admin assistant requiring fluent English
+02:03:29  [11/15] Executive Assistant @ MyVA -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:03:42  [12/15] Virtual Executive Assistant - Dermatology Practice @ Staffing for Doctors -> rejected: The role is a remote executive assistant position at a staffing agency requiring fluent En
+02:03:52  [13/15] Construction Admin Assistant (w/ Australian Experience) @ Set Up My Offshore (SUMO) -> rejected: Remote admin assistant role for an Australian construction company via an offshore staffin
+02:03:59  [14/15] Senior Executive Assistant & Client Success Operations Manag @ Scale Virtually -> rejected: Fully remote VA agency role for an Executive Assistant with operations duties, posted in E
+02:04:27  [15/15] Client Care Coordinator / Administrative Assistant (US East  @ Beacon Talent -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:04:30  Google Sheet updated: Leads, Rejected, Run Log.
+02:04:30  Run summary: {"Run Time (UTC)": "2026-11-29 01:59", "Trigger": "Schedule (GitHub Actions)", "Fetched": 261, "Passed Keyword Filter": 80, "Already Seen": 62, "Checked by LLM": 15, "Leads Added": 6, "Rejected": 9, "LLM Errors": 0, "Backup AI Used": 0}
+02:04:30  Output: output/run-2026-11-29_0159.json (+ .log and CSV files)
