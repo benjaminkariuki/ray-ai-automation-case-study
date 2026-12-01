@@ -1,0 +1,8 @@
+01:47:58  Run started (Schedule (GitHub Actions)) at 2026-12-01 01:47 UTC
+01:47:59  Settings loaded. Prompt: v1_warm | max jobs: 15
+01:48:14  Fetched 263 postings {'Himalayas': 240, 'RemoteOK': 18, 'Jobicy': 5}
+01:48:15  Keyword filter: 84 matched, 83 already processed, 1 new -> AI (0 deferred to next run)
+01:48:29  [1/1] Customer Success / Executive Assistant @ Remote Recruitment -> rejected: The role is a hybrid Customer Success/Executive Assistant position offered by a recruitmen
+01:48:32  Google Sheet updated: Leads, Rejected, Run Log.
+01:48:32  Run summary: {"Run Time (UTC)": "2026-12-01 01:47", "Trigger": "Schedule (GitHub Actions)", "Fetched": 263, "Passed Keyword Filter": 84, "Already Seen": 83, "Checked by LLM": 1, "Leads Added": 0, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
+01:48:32  Output: output/run-2026-12-01_0147.json (+ .log and CSV files)
