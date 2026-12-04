@@ -1,0 +1,20 @@
+07:40:44  Run started (Schedule (backup trigger)) at 2026-12-04 07:40 UTC
+07:40:44  Settings loaded. Prompt: v1_warm | max jobs: 15
+07:40:59  Fetched 257 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 5}
+07:41:00  Keyword filter: 94 matched, 81 already processed, 13 new -> AI (0 deferred to next run)
+07:41:17  [1/13] Executive Assistant (w/ QuickBooks Experience) @ Big League Movers -> rejected: Fully remote role for Philippines-based Executive Assistant placed by staffing agency Read
+07:41:29  [2/13] Remote Executive Assistant (5+ years experience) @ ADDMORE Services LLC -> rejected: Fully remote executive assistant role from a staffing agency requiring fluent English.
+07:43:01  [3/13] Executive Assistant To CEO @ Starlims Corporation -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:43:44  [4/13] Executive Assistant @ URUS Group -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:44:12  [5/13] Administrative Assistant @ Kairos Power -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:44:21  [6/13] Insurance Administrative Assistant @ My Hero VA -> rejected: Fully remote role for an insurance administrative assistant hired by a VA agency, requirin
+07:44:38  [7/13] REMOTE EXECUTIVE/PERSONAL ASSISTANT II $45-$55Per Hour @ Victory Staffing -> rejected: Remote US-based executive/personal assistant role posted by a staffing agency placing VAs 
+07:45:06  [8/13] Remote Administrative Assistant (Operations) @ Invicta Software -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:45:43  [9/13] Executive Assistant @ Alta Genetics -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:46:25  [10/13] Executive Assistant (C-Suite) @ ActiveProspect -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:46:56  [11/13] Executive Assistant & Digital Growth Coordinator @ Roam -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:47:35  [12/13] Executive Assistant (100% remote) @ Tether Operations Limited -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+07:47:41  [13/13] Remote Executive/Personal Assistant $65Per Hour @ Victory Staffing -> rejected: US-based staffing agency hiring virtual executive/personal assistants for remote client pl
+07:47:46  Google Sheet updated: Leads, Rejected, Run Log.
+07:47:46  Run summary: {"Run Time (UTC)": "2026-12-04 07:40", "Trigger": "Schedule (backup trigger)", "Fetched": 257, "Passed Keyword Filter": 94, "Already Seen": 81, "Checked by LLM": 13, "Leads Added": 8, "Rejected": 5, "LLM Errors": 0, "Backup AI Used": 0}
+07:47:46  Output: output/run-2026-12-04_0740.json (+ .log and CSV files)
