@@ -1,0 +1,13 @@
+00:51:01  Run started (Schedule (GitHub Actions)) at 2026-12-05 00:51 UTC
+00:51:02  Settings loaded. Prompt: v1_warm | max jobs: 15
+00:51:16  Fetched 257 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 5}
+00:51:17  Keyword filter: 101 matched, 95 already processed, 6 new -> AI (0 deferred to next run)
+00:51:36  [1/6] Executive Assistant @ Solvo Global -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:51:57  [2/6] Executive Administrative Assissistant @ ProfitCoach -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:52:32  [3/6] Administrative Assistant B2+ @ Solvo Global -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:52:40  [4/6] AI-Enabled Executive Assistant @ Entrepreneur Cooperative -> rejected: The role is a remote executive assistant position placed by a staffing agency (Emerald) re
+00:53:06  [5/6] Personal Assistant @ Boomering Inc -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:53:30  [6/6] Executive Assistant and Project Coordinator - Diagnostics Pl @ Danaher -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:53:33  Google Sheet updated: Leads, Rejected, Run Log.
+00:53:33  Run summary: {"Run Time (UTC)": "2026-12-05 00:51", "Trigger": "Schedule (GitHub Actions)", "Fetched": 257, "Passed Keyword Filter": 101, "Already Seen": 95, "Checked by LLM": 6, "Leads Added": 5, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
+00:53:33  Output: output/run-2026-12-05_0051.json (+ .log and CSV files)
