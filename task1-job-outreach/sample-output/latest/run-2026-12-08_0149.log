@@ -1,0 +1,13 @@
+01:49:27  Run started (Schedule (GitHub Actions)) at 2026-12-08 01:49 UTC
+01:49:27  Settings loaded. Prompt: v1_warm | max jobs: 15
+01:49:43  Fetched 258 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 6}
+01:49:44  Keyword filter: 110 matched, 104 already processed, 6 new -> AI (0 deferred to next run)
+01:50:07  [1/6] Executive Assistant to the EVP/COO @ Heritage Family Credit Union -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:50:39  [2/6] Executive Assistant @ FICO -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:50:47  [3/6] Bilingual Client Support & Legal Administrative Assistant @ VirtueStaff -> rejected: Fully remote role from Panama for a staffing agency hiring a bilingual legal administrativ
+01:51:07  [4/6] Executive Assistant @ Underwriters Laboratories Inc. -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:51:35  [5/6] Executive Assistant @ Northeast Energy Efficiency Pa -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:51:43  [6/6] 🏖️Executive Assistant - Job Code: 1795126157109 @ Coconut -> rejected: Fully remote virtual assistant agency role requiring fluent English for executive assistan
+01:51:45  Google Sheet updated: Leads, Rejected, Run Log.
+01:51:45  Run summary: {"Run Time (UTC)": "2026-12-08 01:49", "Trigger": "Schedule (GitHub Actions)", "Fetched": 258, "Passed Keyword Filter": 110, "Already Seen": 104, "Checked by LLM": 6, "Leads Added": 4, "Rejected": 2, "LLM Errors": 0, "Backup AI Used": 0}
+01:51:45  Output: output/run-2026-12-08_0149.json (+ .log and CSV files)
