@@ -1,0 +1,12 @@
+02:52:12  Run started (Schedule (GitHub Actions)) at 2026-12-10 02:52 UTC
+02:52:13  Settings loaded. Prompt: v1_warm | max jobs: 15
+02:52:29  Fetched 258 postings {'Himalayas': 240, 'RemoteOK': 11, 'Jobicy': 7}
+02:52:30  Keyword filter: 100 matched, 95 already processed, 5 new -> AI (0 deferred to next run)
+02:53:00  [1/5] Executive Assistant (Entry-level) @ AdvanceCare Health Services -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:53:33  [2/5] Executive Assistant @ Veralto -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:53:59  [3/5] Senior Administrative Assistant @ Drug Hunter -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:54:24  [4/5] Administrative Assistant @ NirYu -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:54:36  [5/5] Assistenz der Geschäftsführung / Executive Assistant (m/w/d) @ AYLASHES -> rejected: The posting is for a fully remote Executive Assistant role at a direct-hire company, writt
+02:54:39  Google Sheet updated: Leads, Rejected, Run Log.
+02:54:39  Run summary: {"Run Time (UTC)": "2026-12-10 02:52", "Trigger": "Schedule (GitHub Actions)", "Fetched": 258, "Passed Keyword Filter": 100, "Already Seen": 95, "Checked by LLM": 5, "Leads Added": 4, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
+02:54:39  Output: output/run-2026-12-10_0252.json (+ .log and CSV files)

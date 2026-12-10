@@ -1,8 +1,0 @@
-01:15:39  Run started (Schedule (GitHub Actions)) at 2026-12-09 01:15 UTC
-01:15:40  Settings loaded. Prompt: v1_warm | max jobs: 15
-01:15:54  Fetched 259 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 7}
-01:15:54  Keyword filter: 112 matched, 111 already processed, 1 new -> AI (0 deferred to next run)
-01:16:20  [1/1] Administrative Assistant @ Client Accelerators -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
-01:16:23  Google Sheet updated: Leads, Rejected, Run Log.
-01:16:23  Run summary: {"Run Time (UTC)": "2026-12-09 01:15", "Trigger": "Schedule (GitHub Actions)", "Fetched": 259, "Passed Keyword Filter": 112, "Already Seen": 111, "Checked by LLM": 1, "Leads Added": 1, "Rejected": 0, "LLM Errors": 0, "Backup AI Used": 0}
-01:16:23  Output: output/run-2026-12-09_0115.json (+ .log and CSV files)
