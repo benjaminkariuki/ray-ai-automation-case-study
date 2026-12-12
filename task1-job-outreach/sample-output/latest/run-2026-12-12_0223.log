@@ -1,0 +1,14 @@
+02:23:41  Run started (Schedule (GitHub Actions)) at 2026-12-12 02:23 UTC
+02:23:42  Settings loaded. Prompt: v1_warm | max jobs: 15
+02:23:57  Fetched 262 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 10}
+02:23:57  Keyword filter: 94 matched, 87 already processed, 7 new -> AI (0 deferred to next run)
+02:24:23  [1/7] Executive Assistant @ Green Ocean Property Managemen -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:24:35  [2/7] Remote Administrative Assistant-Behavioural Health @ Career Directions Limited (CDL -> rejected: The role is a fully remote administrative assistant position for a behavioral health pract
+02:24:47  [3/7] Bookkeeper / Executive Assistant @ VirtueStaff -> rejected: Role is primarily a bookkeeping position with executive assistant duties, hired by a staff
+02:24:59  [4/7] AI-Trained Executive Assistant (Part-Time) @ Virtual Assist -> rejected: Fully remote part-time Executive Assistant role requiring fluent English, posted by a virt
+02:25:28  [5/7] Executive Assistant @ Ping Identity -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:26:43  [6/7] Executive Assistant @ Cooperative Business Services  -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:27:28  [7/7] Executive Assistant @ Bayer -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+02:27:32  Google Sheet updated: Leads, Rejected, Run Log.
+02:27:32  Run summary: {"Run Time (UTC)": "2026-12-12 02:23", "Trigger": "Schedule (GitHub Actions)", "Fetched": 262, "Passed Keyword Filter": 94, "Already Seen": 87, "Checked by LLM": 7, "Leads Added": 4, "Rejected": 3, "LLM Errors": 0, "Backup AI Used": 0}
+02:27:32  Output: output/run-2026-12-12_0223.json (+ .log and CSV files)
