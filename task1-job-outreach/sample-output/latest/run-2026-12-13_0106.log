@@ -1,0 +1,21 @@
+01:06:28  Run started (Schedule (GitHub Actions)) at 2026-12-13 01:06 UTC
+01:06:29  Settings loaded. Prompt: v1_warm | max jobs: 15
+01:06:43  Fetched 262 postings {'Himalayas': 240, 'RemoteOK': 11, 'Jobicy': 11}
+01:06:44  Keyword filter: 88 matched, 74 already processed, 14 new -> AI (0 deferred to next run)
+01:07:18  [1/14] Executive Assistant @ Equitable -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:07:43  [2/14] Executive Assistant -  Director @ Circle of Greatness -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:08:09  [3/14] Administrative Assistant, Grammy U @ The Recording Academy -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:09:15  [4/14] Administrative Coordinator, Network Services @ Engaged - Transforming Workpla -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:09:31  [5/14] Executive Assistant - VP, License Compliance Lead @ Autodesk -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:09:55  [6/14] EXECUTIVE ASSISTANT / CHIEF OF STAFF TO FOUNDER @ Kerten Hospitality -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:10:21  [7/14] Executive Assistant @ Firegang Dental Marketing -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:10:43  [8/14] Executive Assistant @ Solventum -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:11:18  [9/14] Program and Administrative Assistant, Asia @ Co-Impact -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:12:19  [10/14] Admin Assistant @ Bsm -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:12:54  [11/14] Executive Assistant @ Health Quality Innovators -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:13:49  [12/14] Work-From-Home Administrative Assistant - Sky Accountants (B @ WizeTalent (a service/brand of -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:14:36  [13/14] EXECUTIVE ASSISTANT / CHIEF OF STAFF TO FOUNDER @ Kerten Hospitality -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+01:14:51  [14/14] 🥥Chief of Staff / Executive Assistant - Job Code: 1796830098 @ Coconut -> rejected: Remote global role with CST hours, English required, executive assistant/chief of staff po
+01:14:54  Google Sheet updated: Leads, Rejected, Run Log.
+01:14:54  Run summary: {"Run Time (UTC)": "2026-12-13 01:06", "Trigger": "Schedule (GitHub Actions)", "Fetched": 262, "Passed Keyword Filter": 88, "Already Seen": 74, "Checked by LLM": 14, "Leads Added": 13, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
+01:14:54  Output: output/run-2026-12-13_0106.json (+ .log and CSV files)
