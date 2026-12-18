@@ -1,0 +1,15 @@
+00:28:49  Run started (Schedule (GitHub Actions)) at 2026-12-18 00:28 UTC
+00:28:50  Settings loaded. Prompt: v1_warm | max jobs: 15
+00:29:06  Fetched 260 postings {'Himalayas': 240, 'RemoteOK': 10, 'Jobicy': 10}
+00:29:07  Keyword filter: 105 matched, 97 already processed, 8 new -> AI (0 deferred to next run)
+00:29:46  [1/8] Senior Executive Administrative Assistant @ Stryker -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:30:30  [2/8] Part-Time Executive Assistant / Client Coordinator @ Virtual Assist -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:31:46  [3/8] Executive Assistant @ Mercury -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:32:41  [4/8] Executive Assistant @ Internet Society -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:33:11  [5/8] Executive Assistant @ KnowBe4 -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:33:32  [6/8] Executive Assistant - Business Development & Operations @ Emerging Tech -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:33:58  [7/8] Executive Assistant @ Conscia -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:34:05  [8/8] Executive Assistant to CEO @ Imprint -> rejected: Role requires in-office presence in NYC per description, is an Executive Assistant to CEO,
+00:34:09  Google Sheet updated: Leads, Rejected, Run Log.
+00:34:09  Run summary: {"Run Time (UTC)": "2026-12-18 00:28", "Trigger": "Schedule (GitHub Actions)", "Fetched": 260, "Passed Keyword Filter": 105, "Already Seen": 97, "Checked by LLM": 8, "Leads Added": 7, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
+00:34:09  Output: output/run-2026-12-18_0028.json (+ .log and CSV files)
