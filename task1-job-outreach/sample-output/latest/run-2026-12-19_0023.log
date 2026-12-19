@@ -1,0 +1,11 @@
+00:23:58  Run started (Schedule (GitHub Actions)) at 2026-12-19 00:23 UTC
+00:23:59  Settings loaded. Prompt: v1_warm | max jobs: 15
+00:24:12  Fetched 261 postings {'Himalayas': 240, 'RemoteOK': 11, 'Jobicy': 10}
+00:24:13  Keyword filter: 105 matched, 101 already processed, 4 new -> AI (0 deferred to next run)
+00:24:56  [1/4] Contract Executive Administrative Assistant @ RxBenefits -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:25:35  [2/4] Executive Assistant To CEO @ Sembi -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:26:00  [3/4] Executive Administrative Assistant @ Indigenous Primary Health Care -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:26:27  [4/4] Executive Assistant @ Propelus -> LEAD (nvidia/nemotron-3-ultra-550b-a55b:free (OpenRouter))
+00:26:30  Google Sheet updated: Leads, Rejected, Run Log.
+00:26:30  Run summary: {"Run Time (UTC)": "2026-12-19 00:23", "Trigger": "Schedule (GitHub Actions)", "Fetched": 261, "Passed Keyword Filter": 105, "Already Seen": 101, "Checked by LLM": 4, "Leads Added": 4, "Rejected": 0, "LLM Errors": 0, "Backup AI Used": 0}
+00:26:30  Output: output/run-2026-12-19_0023.json (+ .log and CSV files)
