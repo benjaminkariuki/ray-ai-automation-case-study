@@ -1,0 +1,13 @@
+07:40:26  Run started (Schedule (backup trigger)) at 2026-12-20 07:40 UTC
+07:40:28  Settings loaded. Prompt: v1_warm | max jobs: 15
+07:40:43  Fetched 261 postings {'Himalayas': 240, 'RemoteOK': 11, 'Jobicy': 10}
+07:40:44  Keyword filter: 91 matched, 85 already processed, 6 new -> AI (0 deferred to next run)
+07:41:18  [1/6] Executive Assistant / Operations Coordinator @ International Development Reso -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:42:20  [2/6] Administrative Assistant Sr @ MultiCare Health System -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:42:52  [3/6] Sr. Executive Assistant @ Trend Micro -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:43:26  [4/6] Executive Assistant @ REXEL -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:43:59  [5/6] Executive Assistant to the Chief Advancement Officer @ William Carey International Un -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:44:25  [6/6] Group Executive Assistant @ TJX -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+07:44:28  Google Sheet updated: Leads, Rejected, Run Log.
+07:44:28  Run summary: {"Run Time (UTC)": "2026-12-20 07:40", "Trigger": "Schedule (backup trigger)", "Fetched": 261, "Passed Keyword Filter": 91, "Already Seen": 85, "Checked by LLM": 6, "Leads Added": 6, "Rejected": 0, "LLM Errors": 0, "Backup AI Used": 12}
+07:44:28  Output: output/run-2026-12-20_0740.json (+ .log and CSV files)
