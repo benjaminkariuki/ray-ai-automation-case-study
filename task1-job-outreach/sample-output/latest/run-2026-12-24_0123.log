@@ -1,0 +1,21 @@
+01:23:30  Run started (Schedule (GitHub Actions)) at 2026-12-24 01:23 UTC
+01:23:30  Settings loaded. Prompt: v1_warm | max jobs: 15
+01:23:45  Fetched 258 postings {'Himalayas': 240, 'RemoteOK': 11, 'Jobicy': 7}
+01:23:46  Keyword filter: 92 matched, 78 already processed, 14 new -> AI (0 deferred to next run)
+01:23:52  [1/14] Executive Assistant - Bookkeeping Support @ Veta Virtual -> rejected: The posting is a fully remote, English-language executive assistant role posted by a virtu
+01:24:14  [2/14] Executive Assistant @ WebPT -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:24:35  [3/14] Executive Assistant, Nordics @ BeiGene -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:24:54  [4/14] Executive Assistant - AI & Business Operations @ M365Connect -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:25:17  [5/14] Bilingual Spanish-English Executive Assistant @ Ataraxis Management -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:26:01  [6/14] Bilingual Spanish-English Executive Assistant @ Ataraxis Management -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:26:31  [7/14] Bilingual Spanish-English Executive Assistant @ Ataraxis Management -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:26:53  [8/14] Bilingual Spanish-English Executive Assistant @ Ataraxis Management -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:26:58  [9/14] Executive Assistant @ PERSOLKELLY -> rejected: The posting is a fully remote Executive Assistant role written in English, hired by a staf
+01:27:23  [10/14] Virtual Administrative assistant @ Fox Hill Entertainment LLC -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:27:28  [11/14] Dura-Line Contract HR Administrative Assistant (TN, US) @ Orbia -> rejected: The posting is a fully remote HR administrative role at a corporate company, written in En
+01:27:58  [12/14] Intake Administrative Assistant @ Rob Levine Legal Solutions -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:28:04  [13/14] Accounting Administrative Assistant @ PartsBase -> rejected: Fully remote, English posting, role is accounting-focused not executive assistance, hired 
+01:28:30  [14/14] Office Administrator - Executive Assistant @ Water Tower Group -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:28:33  Google Sheet updated: Leads, Rejected, Run Log.
+01:28:33  Run summary: {"Run Time (UTC)": "2026-12-24 01:23", "Trigger": "Schedule (GitHub Actions)", "Fetched": 258, "Passed Keyword Filter": 92, "Already Seen": 78, "Checked by LLM": 14, "Leads Added": 10, "Rejected": 4, "LLM Errors": 0, "Backup AI Used": 24}
+01:28:33  Output: output/run-2026-12-24_0123.json (+ .log and CSV files)
