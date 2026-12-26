@@ -1,0 +1,14 @@
+01:05:55  Run started (Schedule (GitHub Actions)) at 2026-12-26 01:05 UTC
+01:05:56  Settings loaded. Prompt: v1_warm | max jobs: 15
+01:06:10  Fetched 255 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 3}
+01:06:10  Keyword filter: 92 matched, 85 already processed, 7 new -> AI (0 deferred to next run)
+01:06:33  [1/7] Executive Assistant & Program Coordinator @ ResMed -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:06:56  [2/7] Executive Administrator @ Sanguine Biosciences -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:07:16  [3/7] Executive Assistant @ Jambrina CPA -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:07:24  [4/7] General Executive Assistant @ SmartScale360 -> rejected: The posting is an English-language remote Executive Assistant role hired by a firm that ma
+01:07:30  [5/7] GTM Executive Assistant | $1.5K - $2K USD Base monthly + Rem @ UPROSPECT -> rejected: The posting is a fully remote, English‑language Executive Assistant role posted by a recru
+01:07:57  [6/7] Virtual Assistant / Executive Assistant (Partnerships & Outr @ Afina -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:08:19  [7/7] Executive Assistant to the CEO @ Treantly -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+01:08:21  Google Sheet updated: Leads, Rejected, Run Log.
+01:08:21  Run summary: {"Run Time (UTC)": "2026-12-26 01:05", "Trigger": "Schedule (GitHub Actions)", "Fetched": 255, "Passed Keyword Filter": 92, "Already Seen": 85, "Checked by LLM": 7, "Leads Added": 5, "Rejected": 2, "LLM Errors": 0, "Backup AI Used": 12}
+01:08:21  Output: output/run-2026-12-26_0105.json (+ .log and CSV files)
