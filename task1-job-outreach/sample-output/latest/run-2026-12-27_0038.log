@@ -1,0 +1,7 @@
+00:38:54  Run started (Schedule (GitHub Actions)) at 2026-12-27 00:38 UTC
+00:38:55  Settings loaded. Prompt: v1_warm | max jobs: 15
+00:39:10  Fetched 257 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 5}
+00:39:11  Keyword filter: 96 matched, 96 already processed, 0 new -> AI (0 deferred to next run)
+00:39:11  Google Sheet updated: Leads, Rejected, Run Log.
+00:39:11  Run summary: {"Run Time (UTC)": "2026-12-27 00:38", "Trigger": "Schedule (GitHub Actions)", "Fetched": 257, "Passed Keyword Filter": 96, "Already Seen": 96, "Checked by LLM": 0, "Leads Added": 0, "Rejected": 0, "LLM Errors": 0, "Backup AI Used": 0}
+00:39:11  Output: output/run-2026-12-27_0038.json (+ .log and CSV files)
