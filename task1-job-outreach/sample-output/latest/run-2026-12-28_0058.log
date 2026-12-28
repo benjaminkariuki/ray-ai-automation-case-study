@@ -1,0 +1,8 @@
+00:58:08  Run started (Schedule (GitHub Actions)) at 2026-12-28 00:58 UTC
+00:58:09  Settings loaded. Prompt: v1_warm | max jobs: 15
+00:58:23  Fetched 257 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 5}
+00:58:23  Keyword filter: 88 matched, 87 already processed, 1 new -> AI (0 deferred to next run)
+00:58:43  [1/1] Executive Assistant @ Demandbase, Inc. -> LEAD (@cf/openai/gpt-oss-120b (Cloudflare))
+00:58:45  Google Sheet updated: Leads, Rejected, Run Log.
+00:58:45  Run summary: {"Run Time (UTC)": "2026-12-28 00:58", "Trigger": "Schedule (GitHub Actions)", "Fetched": 257, "Passed Keyword Filter": 88, "Already Seen": 87, "Checked by LLM": 1, "Leads Added": 1, "Rejected": 0, "LLM Errors": 0, "Backup AI Used": 2}
+00:58:45  Output: output/run-2026-12-28_0058.json (+ .log and CSV files)
