@@ -1,8 +1,0 @@
-01:51:22  Run started (Schedule (GitHub Actions)) at 2026-12-30 01:51 UTC
-01:51:23  Settings loaded. Prompt: v1_warm | max jobs: 15
-01:51:38  Fetched 258 postings {'Himalayas': 240, 'RemoteOK': 12, 'Jobicy': 6}
-01:51:38  Keyword filter: 93 matched, 92 already processed, 1 new -> AI (0 deferred to next run)
-01:51:41  [1/1] Remote Executive Assistant @ Fidelity Partners -> rejected: Remote executive assistant role for a staffing agency placing contractors at NIH, requirin
-01:51:43  Google Sheet updated: Leads, Rejected, Run Log.
-01:51:43  Run summary: {"Run Time (UTC)": "2026-12-30 01:51", "Trigger": "Schedule (GitHub Actions)", "Fetched": 258, "Passed Keyword Filter": 93, "Already Seen": 92, "Checked by LLM": 1, "Leads Added": 0, "Rejected": 1, "LLM Errors": 0, "Backup AI Used": 0}
-01:51:43  Output: output/run-2026-12-30_0151.json (+ .log and CSV files)
